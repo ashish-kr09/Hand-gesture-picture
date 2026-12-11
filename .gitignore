@@ -1,0 +1,15 @@
+node_modules/
+dist/
+__pycache__/
+*.pyc
+.venv/
+backend/.env
+backend/*.db
+backend/uploads/*
+!backend/uploads/.gitkeep
+backend/models/*
+!backend/models/.gitkeep
+frontend/.env.local
+.DS_Store
+
+*.tsbuildinfo
